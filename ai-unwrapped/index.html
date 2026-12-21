@@ -34,7 +34,7 @@ main>section{padding-block:36px;border-bottom:1px solid var(--line)}.measure{max
 .outputs{margin-top:20px}.outputs h3{margin:14px 0 8px}.summary-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5;margin:0 0 12px;font:inherit}
 .results-grid,.prompt-grid{display:grid;gap:12px}.prompt{display:grid;align-content:start;gap:10px}.prompt header{display:flex;align-items:start;justify-content:space-between;gap:8px}
 .prompt h3 span{font:680 .92rem var(--mono);color:#ffad85}.prompt pre{padding:12px;background:#160f0c;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;font: .9rem/1.55 var(--mono);border-radius:8px}
-.primary{background:var(--orange);color:var(--ink);border-color:transparent}.booking[aria-disabled=true]{display:none}.footer{padding-block:22px;font-size:.9rem}.footer img{width:32px;margin-bottom:10px}.footer p{color:var(--muted)}
+.primary{background:var(--orange);color:var(--ink);border-color:transparent}.footer{padding-block:22px;font-size:.9rem}.footer img{width:32px;margin-bottom:10px}.footer p{color:var(--muted)}
 #message{min-height:1.35em;margin-top:10px;color:#ffd5c1}.skip{position:absolute;top:-100px;z-index:5;background:var(--cream);color:var(--ink);padding:8px}.skip:focus{top:8px}
 dialog{margin:0;max-width:none;max-height:none;width:100%;height:100%;height:100dvh;padding:0;border:none;color:var(--ink);background:var(--orange);overflow:hidden}
 dialog::backdrop{background:#120d0a}.story{--fg:var(--ink);--bg:var(--orange);--shape:#b22c19;display:grid;grid-template-rows:auto minmax(0,1fr) auto;width:100%;height:100%;background:var(--bg);color:var(--fg);position:relative;isolation:isolate;touch-action:pan-y}
@@ -161,7 +161,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <h1>Your <span>2026 AI,</span> Unwrapped</h1>
 <p class="lede">A year-in-review for your company's AI tools. What you paid for. What got used. What actually changed.</p>
 <p class="tagline">Every vendor will send you a usage recap. Here's the one that asks what it was worth.</p>
-<div class="actions"><a class="button" href="#tool">Unwrap my AI year</a><a class="button alt booking" data-url="{{BOOKING_URL}}?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=ai_unwrapped" aria-disabled="true">Book a 20-min workflow review</a></div>
+<div class="actions"><a class="button" href="#tool">Unwrap my AI year</a><a class="button alt booking" href="https://calendly.com/aidan_/autostep?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=ai_unwrapped&amp;utm_content=lead_magnet">Book a 15-min workflow review</a></div>
 <nav class="nav" aria-label="Resource sections"><a href="#prompts">10 Claude prompts</a><a href="#why">Why usage isn't value</a></nav>
 </div></header>
 <main id="main" class="shell">
@@ -199,7 +199,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p class="muted">Estimates from your inputs. Usage isn't value: the only way to know what changed is to measure the work before and after.</p>
 <div class="actions"><button type="button" id="copy-summary">Copy summary as text</button><button type="button" id="edit">Edit inputs</button></div>
 <div class="block results-grid"><label>Name on card (optional)<input id="card-name" maxlength="40" autocomplete="off"></label></div>
-<div class="actions"><button type="button" id="download">Download share PNG</button><a class="button booking" data-url="{{BOOKING_URL}}?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=ai_unwrapped" aria-disabled="true">Book a 20-min workflow review</a></div>
+<div class="actions"><button type="button" id="download">Download share PNG</button><a class="button booking" href="https://calendly.com/aidan_/autostep?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=ai_unwrapped&amp;utm_content=lead_magnet">Book a 15-min workflow review</a></div>
 <p id="summary-status" role="status"></p>
 </section>
 </section>
@@ -221,7 +221,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <p>Autostep uses authorized observation of real workflows to see how work moves across applications. We look at what the work costs, including handoffs and rework, and help teams decide where AI could help and where another change fits better. The baseline gives you something to check after the change.</p>
 <p>In one assessment covering just 10 people, Autostep identified $125,000–$200,000 in annualized process and automation opportunities.</p>
 <p>Identified opportunities, not guaranteed or realized results. Every business is evaluated on its own work, volumes and costs.</p>
-<div class="actions"><a class="button booking" data-url="{{BOOKING_URL}}?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=ai_unwrapped" aria-disabled="true">Book a 20-min workflow review</a></div></div></section>
+<div class="actions"><a class="button booking" href="https://calendly.com/aidan_/autostep?utm_source=linkedin&amp;utm_medium=social&amp;utm_campaign=ai_unwrapped&amp;utm_content=lead_magnet">Book a 15-min workflow review</a></div></div></section>
 </main>
 <footer class="shell footer"><img width="32" height="21" src="data:image/png;base64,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" alt=""><p>Autostep, a product of Accrued, Inc. · <a href="https://www.autostep.ai/">autostep.ai</a> · Planning aid, not financial advice. · Not affiliated with Spotify, Anthropic or any AI vendor mentioned. Claude is a product of Anthropic.</p></footer>
 <dialog id="story-dialog" aria-label="Your AI year in nine cards">
@@ -294,14 +294,7 @@ for (const name of ["Ops","Finance","RevOps/sales","Customer support","Marketing
   label.append(input, name);
   $("teams").append(label);
 }
-for (const link of document.querySelectorAll(".booking")) {
-  const target = link.dataset.url;
-  if (target.includes("{{")) continue;
-  const url = new URL(target, location.href);
-  if (url.protocol !== "https:") continue;
-  link.href = url.href;
-  link.removeAttribute("aria-disabled");
-}
+
 
 function syncToolChoices() {
   const choices = Array.from(toolsBox.children)

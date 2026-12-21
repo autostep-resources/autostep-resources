@@ -4,7 +4,7 @@ A year-in-review for your company’s AI tools. What you paid for. What got used
 
 Every vendor will send you a usage recap. Here's the one that asks what it was worth.
 
-Unwrap my AI year · Book a 20-min workflow review
+Unwrap my AI year · Book a 15-min workflow review
 
 ## The Unwrapped tool
 
@@ -148,7 +148,7 @@ In one assessment covering just 10 people, Autostep identified $125,000–$200,0
 
 Identified opportunities, not guaranteed or realized results. Every business is evaluated on its own work, volumes and costs.
 
-Book a 20-min workflow review → {{BOOKING_URL}}?utm_source=linkedin&utm_medium=social&utm_campaign=ai_unwrapped
+Book a 15-min workflow review → https://calendly.com/aidan_/autostep?utm_source=linkedin&utm_medium=social&utm_campaign=ai_unwrapped&utm_content=lead_magnet
 
 ## Footer
 
