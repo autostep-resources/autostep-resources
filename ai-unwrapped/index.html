@@ -428,7 +428,7 @@ function getInputs() {
   const tools = [...toolsBox.children].map(row => ({
     id:row.dataset.key, name:getText(row,"tool"), category:getText(row,"category"),
     paid:readNumber(row,"paid"), active:readNumber(row,"active"), cost:readNumber(row,"cost"),
-    pilots:readNumber(row,"pilots"), scaled:readNumber(row,"scaled"), metric:getText(row,"metric")
+    pilots:readNumber(row,"pilots"), scaled:readNumber(row,"scaled"), metric:getText(row,"metric"), metricNote:getText(row,"metric-note")
   })).filter(tool => tool.name);
   const workflows = [...workflowsBox.children].map(row => ({
     name:getText(row,"workflow"), tool:getText(row,"linked"),
@@ -566,6 +566,8 @@ function summaryText(data) {
     topOutcomes,withBaseline,metricsAnswered,outcomes,workflowComparisons,pilotTotal,pilotRows,scaled,scaleRows,primary,runner} = data;
   const sectors = inputs.teams.join(", ") || "Unspecified";
   const resultsTools = count ? qty(outcomes.length) + " of " + qty(count) : "Unknown";
+  const notes = inputs.tools.filter(tool => tool.metric === "baseline" && tool.metricNote);
+  const toolNames = new Map(inputs.tools.map(tool => [tool.id,tool.name]));
   return [
     inputs.example ? "Your 2026 AI, Unwrapped · Example Co. (fictional)" : "Your 2026 AI, Unwrapped",
     "Employees: " + qty(inputs.employees) + " · Teams: " + sectors,
@@ -586,6 +588,12 @@ function summaryText(data) {
     "Cost per active user (annual cost per active paid seat)",
     ...(perUser.length ? perUser.map(item => item.name + " · " + money(item.value) + "/yr") : ["Unknown"]),
     "",
+    ...(notes.length ? ["Baselined metric notes",...notes.map(tool => tool.name + " · " + tool.metricNote),""] : []),
+    ...(inputs.workflows.length ? ["Workflow results entered",...inputs.workflows.map(workflow => {
+      const details = [workflow.name || "Unnamed workflow",toolNames.get(workflow.tool),
+        "Before and after: " + (workflow.before || "Unknown"),workflow.changed];
+      return details.filter(Boolean).join(" · ");
+    }),""] : []),
     "Your 2027 resolutions",
     ...resolutions(data).map((line,index) => (index+1) + ". " + line),
   ].join("\n");

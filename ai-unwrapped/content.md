@@ -48,6 +48,8 @@ First match wins. When multiple rules apply, also show the second match. Leave t
 
 Show tools, spend, paid and active seats, utilization, ghost seats and their estimated annual allocation, each tool’s cost per active user, both tool rankings, baselined and measured results, pilot and scale totals, shadow AI, the personality and resolutions. Include an optional “Name on card” field. The 1080 × 1350 share card shows the organizational archetype, utilization, ghost-seat cost and tools with a measured result, with the Autostep mark and autostep.ai.
 
+The private text summary also shows any baseline notes and workflow observations you entered. The share graphic contains only the archetype and the three aggregate measures.
+
 Small print. Estimates from your inputs. Usage isn't value: the only way to know what changed is to measure the work before and after.
 
 ## 10 Claude prompts to unwrap it properly
